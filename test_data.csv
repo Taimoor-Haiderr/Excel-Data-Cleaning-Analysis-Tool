@@ -1,0 +1,16 @@
+Name,Age,Email,Department,Salary,Join_Date,Score,Bonus,Gender,Experience,Location,Status
+Alice Johnson,25.0,alice@x.com,IT,55000,2023-01-15,85.0,5500.0,F,3,New York,Active
+Bob Smith,34.0,bob@x.com,HR,62000,2022-06-20,92.0,6200.0,M,8,Los Angeles,Active
+Carol Davis,,carol@x.com,Finance,48000,2024-03-10,78.0,4800.0,F,5,Chicago,Active
+David Brown,45.0,,Marketing,71000,2021-11-05,95.0,7100.0,M,15,Houston,Active
+Emma Wilson,29.0,emma@x.com,IT,59000,2023-09-12,,5900.0,F,4,Phoenix,Active
+Frank Miller,38.0,frank@x.com,HR,64000,2022-08-18,88.0,6400.0,M,10,Philadelphia,Active
+Grace Lee,31.0,grace@x.com,Finance,51000,2024-02-28,91.0,5100.0,F,6,San Antonio,Active
+Henry Clark,42.0,henry@x.com,Marketing,73000,2021-12-01,94.0,7300.0,M,14,San Diego,Active
+Ivy Adams,27.0,ivy@x.com,IT,56000,2023-05-20,82.0,5600.0,F,3,Dallas,Active
+Jack White,36.0,jack@x.com,HR,61000,2022-10-15,89.0,6100.0,M,9,Austin,Active
+Karen Hill,,karen@x.com,Finance,49000,2023-07-08,76.0,,F,4,Jacksonville,Active
+Leo Turner,52.0,leo@x.com,Marketing,88000,2020-03-22,97.0,8800.0,M,20,San Francisco,Active
+Mia Scott,23.0,,IT,42000,2024-06-01,71.0,,F,1,Columbus,Probation
+Bob Smith,34.0,bob@x.com,HR,62000,2022-06-20,92.0,6200.0,M,8,,Active
+Alice Johnson,25.0,alice@x.com,IT,55000,2023-01-15,85.0,5500.0,F,3,New York,Active
